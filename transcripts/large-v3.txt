@@ -1,0 +1,50 @@
+01 | Teröristler kazandı. | Teröristler kazandı.
+02 | VIP koruyun. | VIP koruyun.
+03 | Önden gelelim. | Önden girelim.
+04 | Samuray'a... | KAMERAYA
+05 | Son teravere. | Son teravere.
+06 | Takım halinde gidelim. | Takım halinde gidelim.
+07 | Anlaşıldı tamam. | Anlaşıldı tamam.
+08 | Rehine kurtarıldı. | Rahine kurtarıldı.
+09 | Takım toplandı. | Takım toplandı.
+10 | Pozisyonunu koru. | Polis 4'ünü koru.
+11 | Adam ses mi? | Adam ses mi?
+12 | Hadi bitirelim şu işi. | Hadi bitirelim şu işi.
+13 | Bizden biri öldü. | Bizden biri öldü.
+14 | Randevu noktasına gelin. | Randevu noktasına gelin.
+15 | Hadi bitiriyoruz. | Hadi bitiriyoruz.
+16 | Tamam gidiyoruz. | Tamam gidiyoruz.
+17 | Altyazı M.K. | 
+18 | Ruin elde et. | Ruin elde et.
+19 | Altyazı M.K. | 
+20 | Beni takip edin. | Beni takip edin.
+21 | Hadi çıkalım buradan. | Hadi çıkalım buradan.
+22 | Ateş altındayım yardım edin! | Ateş altındayım yardım edin!
+23 | Bölgeyi kuşatın. | Bölgeyi kuşatın.
+24 | Yürüyün, yürüyün. | Birini indirdim.
+25 | Takım geri çekil! | Takım geri çekil.
+26 | Antiteröristler kazandı. | Antiteröristler kazandı.
+27 | Takım giriyoruz. | Takım giriyoruz.
+28 | raporu veriyorum | raporu veriyorum
+29 | Önce bende. | Önce bende.
+30 | Yerimdeyim. | Yerimdeyim.
+31 | Hı hı. | Hı hı.
+32 | Altyazı M.K. | Ben görürdüm.
+33 | Anlatıyorum. | Anlatıyorum.
+34 | Oraya men et. | Oraya men et.
+35 | O kadar dolayı tuhaf bir madde. | Gördüğü için teşekkürler.
+36 | Altyazı M.K. | Allah'a emanet olun.
+37 | Takım rapor ver. | Takım rapor ver.
+38 | Hadi hadi hadi! | Hadi hadi hadi!
+39 | Pozisyon alın ve emrimi bekleyin. | Posisyon alın ve emrini bekleyin.
+40 | Takım komuta bende. | Takım komuta bende.
+41 | Örgüt emir. | Örgü temiz.
+42 | Arkanda daire oluşturun. | Arkanda daire oluşturun.
+43 | Toplam beğenmiştiniz değil mi? | Kutlama yerleştirildi.
+44 | Bomba etkisiz hale getirildi. | Ama etkisiz hale getirildi.
+45 | Uzaklaşın bomba patlamak üzere. | Uzaklaşın bomba patlamak üzere.
+46 | Hadi çıkar beni buradan. | Hadi çıkar beni buradan.
+47 | Tamam hadi gidelim. | Tamam hadi gidelim.
+48 | Tamam gidelim. | Tamam gidelim.
+49 | Çıkarın beni bu cehennemden. | Çıkarın beni bu cehennemden.
+50 | Hadi gidelim. | Hadi gidelim.
