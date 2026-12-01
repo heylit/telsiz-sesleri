@@ -1,7 +1,7 @@
 name: APK derle
 on:
   push:
-    paths-ignore: ['apk/**', 'tools/**', 'transcripts/**', '.github/workflows/transcribe.yml']
+    paths-ignore: ['apk/**', 'tools/**', 'transcripts/**', '.github/workflows/transcribe.yml', '.github/workflows/subs.yml']
   workflow_dispatch:
 permissions:
   contents: write
